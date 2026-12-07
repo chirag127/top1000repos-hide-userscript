@@ -23,3 +23,11 @@ Malformed data, public Gists, truncated files, authentication failures and netwo
 ## Verification
 
 Run `node test_sync.cjs` and `python test_browser.py` (Playwright and Chromium required). The sync test uses a simulated GitHub transport and does not create or modify a real Gist. Live authenticated sync still requires an explicit user opt-in and credentials.
+
+## Project layout
+
+- `top1000repos-hide.user.js`: the userscript (matches `https://top1000repos.com/*`).
+- `test_sync.cjs`: Node test of sync merge logic with a simulated GitHub transport.
+- `test_browser.py`: Playwright test of button labeling on a site-shaped DOM.
+- `okf/`: durable knowledge notes.
+- `LICENSE`: MIT.

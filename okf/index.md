@@ -10,4 +10,6 @@ description: Durable notes for the Top1000Repos hide userscript with opt-in secr
 - [Commands](commands.md): test commands with healthy output.
 - [Decisions](decisions.md): design choices evident in the code.
 
-Shared workspace guidance lives in C:/ws/okf/index.md.
+This repo is a submodule of the `userscripts` collection
+(`scripts/top1000repos-hide/`), which holds the shared catalog and metadata
+validation.

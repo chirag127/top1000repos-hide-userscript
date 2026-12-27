@@ -1,8 +1,7 @@
 ---
 type: Reference
 description: Design decisions evident in the userscript code and comments.
-tags: [decisions, sync]
-generated: {by: claude-code, at: 2026-12-07}
+reviewed: {at: 2026-12-27, status: current}
 ---
 
 # Decisions

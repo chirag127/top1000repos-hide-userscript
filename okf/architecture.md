@@ -2,7 +2,8 @@
 type: Architecture
 description: Structure of top1000repos-hide.user.js and its Gist sync flow.
 tags: [userscript, gist, sync]
-generated: {by: claude-code, at: 2026-12-07}
+generated: {by: claude-code, at: 2026-12-27}
+reviewed: {at: 2026-12-27, status: current}
 ---
 
 # Architecture

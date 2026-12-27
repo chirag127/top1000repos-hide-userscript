@@ -1,6 +1,7 @@
 ---
 type: Reference
-description: Test commands for the userscript with healthy output, verified 2026-12-07.
+description: Test commands for the userscript with healthy output, verified 2026-12-27.
+reviewed: {at: 2026-12-27, status: current}
 tags: [tests, commands]
 generated: {by: claude-code, at: 2026-12-07}
 ---
